@@ -517,3 +517,8 @@ main { padding-top: calc(var(--f) + var(--hd)); }
   .manifesto__text span { opacity: 1; }
   .chapter { position: relative; }
 }
+
+.vid { margin: 0; }
+.vid__v { display: block; width: 100%; height: auto; aspect-ratio: 1920 / 732; object-fit: cover; background: #000; }
+.vid figcaption { padding-top: 10px; font-size: 14px; }
+.vid__credit { opacity: .6; margin-left: .5em; }
